@@ -20,4 +20,5 @@ Topics:
 
 Version 1: Project introduction completed.
 Version 2: Git collaboration workflow completed.
+Version 3: Repository history audit started.
 
