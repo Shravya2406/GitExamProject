@@ -19,4 +19,5 @@ Topics:
 5\. GitHub Actions
 
 Version 1: Project introduction completed.
+Version 2: Git collaboration workflow completed.
 
