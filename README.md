@@ -22,3 +22,29 @@ Version 1: Project introduction completed.
 Version 2: Git collaboration workflow completed.
 Version 3: Repository history audit started.
 
+PROJECT RELEASE INFORMATION
+
+
+
+Project Name: Git Exam Practical Project
+
+
+
+Version: 1.0
+
+
+
+Status: Stable
+
+
+
+Features:
+
+1\. Pull Request workflow
+
+2\. Repository history audit
+
+3\. Commit tracking
+
+4\. Git collaboration
+
