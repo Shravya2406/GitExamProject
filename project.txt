@@ -1,3 +1,2 @@
 TITLE: Git Lab
-STATUS: READY
-NOTE: Security checked
+STATUS: DRAFT
